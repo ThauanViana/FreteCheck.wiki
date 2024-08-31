@@ -6,6 +6,7 @@ O FreteCheck é um aplicativo que busca integrar sistemas de gerenciamento de en
   <img src="https://github.com/user-attachments/assets/0c948892-4e9d-4349-9e93-772eeb49ec58" alt="Frete Check"/>
 </p>
 
+---  
 
 Feito por:
 
