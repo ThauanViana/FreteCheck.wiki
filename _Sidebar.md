@@ -13,6 +13,12 @@
     <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-GCS-%E2%80%90-Itens-de-configura%C3%A7%C3%A3o-e-controle-de-configura%C3%A7%C3%A3o-e-mudan%C3%A7a">Plano GCS ‐ Itens de configuração e controle de configuração e mudança</a></li>
   </ul>
 </details>
+<details>
+  <summary><strong>Plano de Projeto</strong></summary>
+  <ul>
+    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-de-Projeto-%E2%80%90-Escopo-e-Hist%C3%B3rias">Plano de Projeto ‐ Escopo e Histórias</a></li>
+  </ul>
+</details>
 
 ---
 ## Fase de Modelagem
