@@ -7,3 +7,6 @@
 ---
 ## Fase de Modelagem
 * [Casos de Uso](https://github.com/ThauanViana/FreteCheck/wiki/Casos-de-Uso)
+---
+## Fase de Teste
+* placeholder
