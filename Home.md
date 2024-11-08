@@ -13,4 +13,3 @@ Feito por:
 * Alisson Alexandre Botelho Barros
 * Thauan de Moraes Viana
 * Murilo Carvalho Povoa
-* Pedro Henrique Almeida Leite
