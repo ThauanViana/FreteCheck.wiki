@@ -6,8 +6,14 @@
 * [Canva - Iniciação do Projeto](https://github.com/ThauanViana/FreteCheck/wiki/Canva-%E2%80%90-Inicia%C3%A7%C3%A3o-do-projeto)
 ---
 ## Fase de Planejamento
-* [Plano GCS - Escopo](https://github.com/ThauanViana/FreteCheck/wiki/Plano-GCS-%E2%80%90-Escopo) 
-* [Plano GCS ‐ Itens de configuração e controle de configuração e mudança](https://github.com/ThauanViana/FreteCheck/wiki/Plano-GCS-%E2%80%90-Itens-de-configura%C3%A7%C3%A3o-e-controle-de-configura%C3%A7%C3%A3o-e-mudan%C3%A7a) 
+<details>
+  <summary><strong>Plano de Gestão de Configuração</strong></summary>
+  <ul>
+    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-GCS-%E2%80%90-Escopo">Plano GCS - Escopo</a></li>
+    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-GCS-%E2%80%90-Itens-de-configura%C3%A7%C3%A3o-e-controle-de-configura%C3%A7%C3%A3o-e-mudan%C3%A7a">Plano GCS ‐ Itens de configuração e controle de configuração e mudança</a></li>
+  </ul>
+</details>
+
 ---
 ## Fase de Modelagem
 * [Casos de Uso](https://github.com/ThauanViana/FreteCheck/wiki/Casos-de-Uso)
