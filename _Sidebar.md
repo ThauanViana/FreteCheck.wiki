@@ -18,7 +18,9 @@
   <ul>
     <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-de-Projeto-%E2%80%90-Objetivo-e-Hist%C3%B3rias">Plano de Projeto ‐ Objetivo e Histórias</a></li>
 <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-de-Projeto-%E2%80%90-Defini%C3%A7%C3%A3o-de-Escopo">Plano de Projeto ‐ Definição de Escopos</a></li>
-<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-de-Projeto-%E2%80%90-Escopo-e-Hist%C3%B3rias">Plano de Projeto ‐ Escopo e Histórias</a></li>
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-de-Projeto-%E2%80%90-Casos-de-Uso">Plano de Projeto ‐ Casos de Uso</a></li>
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-de-Projeto-%E2%80%90-C%C3%A1lculo-de-Esfor%C3%A7o,-Prazo-e-Custo">Plano de Projeto ‐ Cálculo de Esforço, Prazo e Custo</a></li>
+
   </ul>
 </details>
 
