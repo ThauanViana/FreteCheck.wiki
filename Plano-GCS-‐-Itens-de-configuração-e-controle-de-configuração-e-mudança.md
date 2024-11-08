@@ -41,3 +41,9 @@ O ambiente onde os ICs serão armazenados será o Github, seguindo o modelo do P
 
 •	Encerramento – Homologação.
 
+## Controle de Configuração e Mudança
+### Processo de Solicitações de Mudança
+O controle de versionamento será realizado através da plataforma github, onde todos os desenvolvedores serão obrigados a subirem pull requests, de forma que possamos validar as alterações necessárias, para que só subam após a revisão e aprovação de dois devs. Assim poderemos realizar o controle de mudanças na branch master e realizar deploys com gestão. 
+###	Controle de Versionamento
+Utilizaremos o Git para realizar o controle de versionamento, de maneira que, cada dev poderá a partir da branch master, consiga criar novas branchs, realizar alterações, realizar merge entre branchs, possamos também ver o histórico e realizar rollback caso necessário. 
+
