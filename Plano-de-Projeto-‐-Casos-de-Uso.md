@@ -1,6 +1,10 @@
-# Estimação de Complexidade: Métrica Pontos por Casos de Uso – PUC
+# Estimação de Complexidade
+## Métrica Pontos por Casos de Uso – PUC
 
+### Casos de Uso
 ![image](https://github.com/user-attachments/assets/9c43e9cd-b8e3-42b2-b0b6-cfe275b81fc5)
+
+### Métrica PUC
 | **UC**  | **Tipo de Interação** | **Regras de Negócio** | **Entidades** | **Tipos de Manipulação** | **Total PNAs** | **Coeficiente** | **PA** | **DA** | **PUC** |
 |---------|-----------------------|-----------------------|---------------|--------------------------|----------------|-----------------|--------|--------|---------|
 | UC1     | Cotar Frete           | 5                     | 2             | 2                        | 1              | 10              | 1      | 10     | 20      | 5,56    |
