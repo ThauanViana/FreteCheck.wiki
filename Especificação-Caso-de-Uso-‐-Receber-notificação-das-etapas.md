@@ -7,5 +7,5 @@
 | **Pré-condição**       | Ter uma entrega ativa                                               |
 | **Pós-condição**       | Notificação com informações como status da entrega                  |
 | **Fluxo Principal**    | 1. Transportadora atualiza o status da entrega;<br>2. Sistema verifica a preferência do cliente para notificação (email ou SMS);<br>3. Notifica o cliente com informações sobre a entrega. |
-| **Fluxo Alternativo**  | Não aplicável.                                                      |
-| **Fluxo de Exceção**   | Não aplicável.                                                      |
+| **Fluxo Alternativo**  |                                                     |
+| **Fluxo de Exceção**   |                                                    |
