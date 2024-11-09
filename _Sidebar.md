@@ -28,8 +28,10 @@
 <details>
   <summary><strong>Plano de Garantia de Qualidade</strong></summary>
   <ul>
-    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-GCS-%E2%80%90-Escopo">Plano GCS - Escopo</a></li>
-    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-GCS-%E2%80%90-Itens-de-configura%C3%A7%C3%A3o-e-controle-de-configura%C3%A7%C3%A3o-e-mudan%C3%A7a">Plano GCS ‐ Itens de configuração e controle de configuração e mudança</a></li>
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-de-Garantia-de-Qualidade-%E2%80%90-Objetivo-e-Escopo">Plano de Garantia de Qualidade ‐ Objetivo e Escopo</a></li>
+    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-de-Garantia-de-Qualidade-%E2%80%90-Padr%C3%A3o,-Documentos-e-T%C3%A9cnicas">Plano de Garantia de Qualidade ‐ Padrão, Documentos e Técnicas</a></li>
+    
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-de-Garantia-de-Qualidade-%E2%80%90-Checklist">Plano de Garantia de Qualidade ‐ Checklist</a></li>
   </ul>
 </details>
 
