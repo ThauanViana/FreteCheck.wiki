@@ -1,5 +1,5 @@
 ## Objetivo
-Esta sessão tem como objetivo detalhar e documentar o planejamento geral do projeto FreteCheck. Além de descrever os processos necessários para o desenvolvimento do sistema, incluindo a definição de escopo, a identificação de requisitos funcionais e não funcionais, a estruturação das atividades de projeto, e o gerenciamento dos riscos. 
+Esta seção tem como objetivo detalhar e documentar o planejamento geral do projeto FreteCheck. Além de descrever os processos necessários para o desenvolvimento do sistema, incluindo a definição de escopo, a identificação de requisitos funcionais e não funcionais, a estruturação das atividades de projeto, e o gerenciamento dos riscos. 
 
 ## Coletar Requisitos do Projeto
 
