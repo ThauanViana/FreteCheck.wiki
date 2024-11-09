@@ -45,10 +45,26 @@
 ---
 ## Fase de Modelagem
 <details>
-  <summary><strong>Engenharia de Software Orientada a Serviços - Análise</strong></summary>
+  <summary><strong>Engenharia de Software Orientada a Serviços</strong></summary>
+  <ul>
+    <li>
+<details>
+  <summary><strong>Fase de Modelagem</strong></summary>
   <ul>
     <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-GCS-%E2%80%90-Escopo">Plano GCS - Escopo</a></li>
     <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-GCS-%E2%80%90-Itens-de-configura%C3%A7%C3%A3o-e-controle-de-configura%C3%A7%C3%A3o-e-mudan%C3%A7a">Plano GCS ‐ Itens de configuração e controle de configuração e mudança</a></li>
+  </ul>
+</details>
+</li>
+    <li>
+<details>
+  <summary><strong>Fase de Análise</strong></summary>
+  <ul>
+    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-GCS-%E2%80%90-Escopo">Plano GCS - Escopo</a></li>
+    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-GCS-%E2%80%90-Itens-de-configura%C3%A7%C3%A3o-e-controle-de-configura%C3%A7%C3%A3o-e-mudan%C3%A7a">Plano GCS ‐ Itens de configuração e controle de configuração e mudança</a></li>
+  </ul>
+</details>
+</li>
   </ul>
 </details>
 
