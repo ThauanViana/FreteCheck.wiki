@@ -20,6 +20,8 @@
 <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-de-Projeto-%E2%80%90-Defini%C3%A7%C3%A3o-de-Escopo">Plano de Projeto ‐ Definição de Escopos</a></li>
 <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-de-Projeto-%E2%80%90-Casos-de-Uso">Plano de Projeto ‐ Casos de Uso</a></li>
 <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-de-Projeto-%E2%80%90-C%C3%A1lculo-de-Esfor%C3%A7o,-Prazo-e-Custo">Plano de Projeto ‐ Cálculo de Esforço, Prazo e Custo</a></li>
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-de-Projeto-%E2%80%90-Riscos-de-Projeto">Plano de Projeto ‐ Riscos de Projeto</a></li>
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-de-Projeto-%E2%80%90-Cronograma-e-Kanban">Plano de Projeto ‐ Cronograma e Kanban</a></li>
 
   </ul>
 </details>
