@@ -11,7 +11,7 @@ Identificar operações candidatas dos processos to be, identificar operações 
 | Consulta transportadoras                        |
 | Exibe cotações                                  |
 
----
+
 
 ### **Acompanhar encomenda**
 | **Operação Candidata**                          |
@@ -20,7 +20,7 @@ Identificar operações candidatas dos processos to be, identificar operações 
 | Exibe lista de encomendas                       |
 | Exibe encomenda                                 |
 
----
+
 
 ### **Receber notificação**
 | **Operação Candidata**                          |
@@ -28,7 +28,7 @@ Identificar operações candidatas dos processos to be, identificar operações 
 | Seleciona encomenda                             |
 | Envia e-mail                                    |
 
----
+
 
 ### **Autenticação**
 | **Operação Candidata**                          |
@@ -37,7 +37,7 @@ Identificar operações candidatas dos processos to be, identificar operações 
 | Valida credenciais                              |
 | Realiza login                                   |
 
----
+
 
 ### **Cadastro**
 | **Operação Candidata**                          |
@@ -46,7 +46,7 @@ Identificar operações candidatas dos processos to be, identificar operações 
 | Valida credenciais                              |
 | Finaliza cadastro                               |
 
----
+
 
 ### **Gerar relatório de performance da loja**
 | **Operação Candidata**                          |
@@ -55,7 +55,7 @@ Identificar operações candidatas dos processos to be, identificar operações 
 | Calcula métricas de desempenho                  |
 | Gera PDF                                        |
 
----
+
 
 ### **Avaliar entrega**
 | **Operação Candidata**                          |
@@ -64,7 +64,7 @@ Identificar operações candidatas dos processos to be, identificar operações 
 | Insere avaliação                                |
 | Exibe avaliação                                 |
 
----
+
 
 ### **Acionar suporte**
 | **Operação Candidata**                          |
@@ -75,7 +75,7 @@ Identificar operações candidatas dos processos to be, identificar operações 
 | Envia e-mail                                    |
 | Exibe chat                                      |
 
----
+
 
 ### **Atender chamados de suporte**
 | **Operação Candidata**                          |
@@ -83,11 +83,114 @@ Identificar operações candidatas dos processos to be, identificar operações 
 | Seleciona chamados                              |
 | Exibe chat                                      |
 
----
+
 
 ### **Realizar pagamento**
 | **Operação Candidata**                          |
 |-------------------------------------------------|
 | Redireciona para o E-Commerce                   |
 | Recebe confirmação do pagamento                 |
+
+## Identificação de Operações Candidatas: Casos de Uso
+
+### **Caso de Uso: Cotar Frete**
+#### **Operação Candidata – Fluxo Principal**
+| **Operação Candidata**                          |
+|-------------------------------------------------|
+| Exibe formulário                                |
+| Valida CEP                                      |
+| Consulta transportadoras                        |
+| Exibe cotações                                  |
+
+
+
+### **Caso de Uso: Acompanhar Encomenda**
+#### **Operação Candidata – Fluxo Principal**
+| **Operação Candidata**                          |
+|-------------------------------------------------|
+| Seleciona encomendas                            |
+| Exibe lista de encomendas                       |
+| Exibe encomenda                                 |
+
+
+
+### **Caso de Uso: Receber notificação das etapas**
+#### **Operação Candidata – Fluxo Principal**
+| **Operação Candidata**                          |
+|-------------------------------------------------|
+| Seleciona preferência de notificação            |
+| Envia e-mail                                    |
+
+#### **Operação Candidata – Fluxo Principal**
+| **Operação Candidata**                          |
+|-------------------------------------------------|
+| Seleciona preferência de notificação            |
+| Envia SMS                                       |
+
+
+
+### **Caso de Uso: Avaliar entrega**
+#### **Operação Candidata – Fluxo Principal**
+| **Operação Candidata**                          |
+|-------------------------------------------------|
+| Exibe formulário de avaliação                   |
+| Insere avaliação                                |
+| Exibe avaliação                                 |
+
+
+
+### **Caso de Uso: Realizar pagamento**
+#### **Operação Candidata – Fluxo Principal**
+| **Operação Candidata**                          |
+|-------------------------------------------------|
+| Redireciona para o E-Commerce                   |
+| Recebe pagamento                                |
+
+
+
+### **Caso de Uso: Gerar Relatórios**
+#### **Operação Candidata – Fluxo Principal**
+| **Operação Candidata**                          |
+|-------------------------------------------------|
+| Busca encomendas por id da loja                 |
+| Calcula métricas de desempenho                  |
+| Gera PDF                                        |
+
+
+
+### **Caso de Uso: Cadastrar na plataforma**
+#### **Operação Candidata – Fluxo Principal**
+| **Operação Candidata**                          |
+|-------------------------------------------------|
+| Busca cadastro por CNPJ                         |
+| Verifica existência de cadastro                 |
+| Finaliza cadastro                               |
+
+#### **Operação Candidata – Fluxo Alternativo**
+| **Operação Candidata**                          |
+|-------------------------------------------------|
+| Busca cadastro por CNPJ                         |
+| Verifica existência de cadastro                 |
+| Exibe CNPJ já cadastrado                        |
+
+
+
+### **Caso de Uso: Atender chamado**
+#### **Operação Candidata – Fluxo Principal**
+| **Operação Candidata**                          |
+|-------------------------------------------------|
+| Exibe lista de chamados                         |
+| Exibe chat                                      |
+
+
+
+### **Caso de Uso: Acionar suporte**
+#### **Operação Candidata – Fluxo Principal**
+| **Operação Candidata**                          |
+|-------------------------------------------------|
+| Exibe formulário do chamado                     |
+| Insere chamado                                  |
+| Gera número de protocolo                        |
+| Envia e-mail                                    |
+| Exibe chat                                      |
 
