@@ -52,7 +52,8 @@
   <summary><strong>Fase de Modelagem</strong></summary>
   <ul>
     <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Fase-Modelagem-%E2%80%90-Objetivo-e-Modelo-de-Processo-As-Is">Objetivo e Modelo de Processo As Is</a></li>
-    <li>
+    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Diagrama-de-Casos-de-Uso">ESOS ‐ Modelagem ‐ Diagrama de Casos de Uso - UML</a></li>
+    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Especifica%C3%A7%C3%A3o-das-Regras-de-Neg%C3%B3cio-e-Requisitos-n%C3%A3o-funcionais">ESOS ‐ Modelagem ‐Especificação das Regras de Negócio e Requisitos não funcionais</a></li>
 <details>
   <summary><strong>Modelo de Processo To Be</strong></summary>
   <ul>
@@ -75,7 +76,31 @@
 <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Processos-To-Be-%E2%80%90-Acionar-Suporte">Modelo de Processo To Be - Acionar Suporte</a></li>
   </ul>
 </details>
-</li>
+<details>
+  <summary><strong>Especificação Casos de Uso</strong></summary>
+  <ul>
+    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Especifica%C3%A7%C3%A3o-Caso-de-Uso-%E2%80%90-Receber-notifica%C3%A7%C3%A3o-das-etapas">Especificação Caso de Uso - Receber Notificação</a></li>
+
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Especifica%C3%A7%C3%A3o-Caso-de-Uso-%E2%80%90-Realizar-pagamento">Especificação Caso de Uso - Realizar Pagamento</a></li>
+
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Especifica%C3%A7%C3%A3o-Caso-de-Uso-%E2%80%90-Gerar-relat%C3%B3rios">Especificação Caso de Uso - Gerar Relatórios</a></li>
+
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Especifica%C3%A7%C3%A3o-Caso-de-Uso-%E2%80%90-Cotar-Frete">Especificação Caso de Uso - Cotar Frete</a></li>
+
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Especifica%C3%A7%C3%A3o-Caso-de-Uso-%E2%80%90-Cadastrar-na-Plataforma-FreteCheck">Especificação Caso de Uso - Cadastrar na Plataforma</a></li>
+
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Especifica%C3%A7%C3%A3o-Caso-de-Uso-%E2%80%90-Avaliar-entrega">Especificação Caso de Uso - Avaliar Entrega</a></li>
+
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Especifica%C3%A7%C3%A3o-Caso-de-Uso-%E2%80%90-Autentica%C3%A7%C3%A3o">Especificação Caso de Uso - Autenticação</a></li>
+
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Especifica%C3%A7%C3%A3o-Caso-de-Uso-%E2%80%90-Acompanhar-Encomenda">Especificação Caso de Uso - Acompanhar Encomenda</a></li>
+
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Especifica%C3%A7%C3%A3o-Caso-de-Uso-%E2%80%90-Atender-Chamado">Especificação Caso de Uso - Atender Chamado</a></li>
+
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Especifica%C3%A7%C3%A3o-Caso-de-Uso-%E2%80%90-Acionar-Suporte">Especificação Caso de Uso - Acionar Suporte</a></li>
+
+  </ul>
+</details>
   </ul>
 </details>
 </li>
