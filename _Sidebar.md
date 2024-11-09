@@ -51,8 +51,31 @@
 <details>
   <summary><strong>Fase de Modelagem</strong></summary>
   <ul>
-    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-GCS-%E2%80%90-Escopo">Plano GCS - Escopo</a></li>
-    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-GCS-%E2%80%90-Itens-de-configura%C3%A7%C3%A3o-e-controle-de-configura%C3%A7%C3%A3o-e-mudan%C3%A7a">Plano GCS ‐ Itens de configuração e controle de configuração e mudança</a></li>
+    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Fase-Modelagem-%E2%80%90-Objetivo-e-Modelo-de-Processo-As-Is">Objetivo e Modelo de Processo As Is</a></li>
+    <li>
+<details>
+  <summary><strong>Modelo de Processo To Be</strong></summary>
+  <ul>
+    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Processos-To-Be-%E2%80%90-Receber-Notifica%C3%A7%C3%A3o">Modelo de Processo To Be - Receber Notificação</a></li>
+
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Processos-To-Be-%E2%80%90-Realizar-Pagamento">Modelo de Processo To Be - Realizar Pagamento</a></li>
+
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Processos-To-Be-%E2%80%90-Gerar-Relat%C3%B3rio">Modelo de Processo To Be - Gerar Relatório</a></li>
+
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Processos-To-Be-%E2%80%90-Cotar-Frete">Modelo de Processo To Be - Cotar Frete</a></li>
+
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Processos-To-Be-%E2%80%90-Avaliar-Entrega">Modelo de Processo To Be - Avaliar Entrega</a></li>
+
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Processos-To-Be-%E2%80%90-Autentica%C3%A7%C3%A3o-e-Cadastro">Modelo de Processo To Be - Autenticação e Cadastro</a></li>
+
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Processos-To-Be-%E2%80%90-Atender-Chamados">Modelo de Processo To Be - Atender Chamados</a></li>
+
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Processos-To-Be-%E2%80%90-Acompanhar-Encomenda">Modelo de Processo To Be - Acompanhar Encomenda</a></li>
+
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Modelagem-%E2%80%90-Processos-To-Be-%E2%80%90-Acionar-Suporte">Modelo de Processo To Be - Acionar Suporte</a></li>
+  </ul>
+</details>
+</li>
   </ul>
 </details>
 </li>
