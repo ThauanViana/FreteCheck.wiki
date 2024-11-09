@@ -47,7 +47,7 @@
 <details>
   <summary><strong>Engenharia de Software Orientada a Serviços</strong></summary>
   <ul>
-    <li>
+    
 <details>
   <summary><strong>Fase de Modelagem</strong></summary>
   <ul>
@@ -103,8 +103,8 @@
 </details>
   </ul>
 </details>
-</li>
-    <li>
+
+    
 <details>
   <summary><strong>Fase de Análise</strong></summary>
   <ul>
@@ -114,7 +114,7 @@
   </ul>
 </details>
 </li>
-    <li>
+    
 <details>
   <summary><strong>Fase de Design</strong></summary>
   <ul>
@@ -135,7 +135,7 @@
 
   </ul>
 </details>
-</li>
+
   </ul>
 </details>
 
