@@ -1,7 +1,7 @@
 ## Objetivo
 Identificar operações candidatas dos processos to be, identificar operações candidatas dos fluxos principais e alternativos dos casos de uso, analisar as operações candidatas, identificar os serviços candidatos do FreteCheck, distribuir os serviços identificados nas camadas de serviços: tarefa, entidade e utilitários e fazer a análise de GAP dos serviços candidatos
 
-## Operações candidatas
+## Identificação de Operações Candidatas: Processo To Be
 
 ### **Solicitar cotação de frete**
 | **Operação Candidata**                          |
