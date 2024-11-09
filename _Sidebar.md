@@ -28,8 +28,8 @@
 <details>
   <summary><strong>Especificação de Requisitos de Domínio LPS</strong></summary>
   <ul>
-    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-GCS-%E2%80%90-Escopo">Plano GCS - Escopo</a></li>
-    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-GCS-%E2%80%90-Itens-de-configura%C3%A7%C3%A3o-e-controle-de-configura%C3%A7%C3%A3o-e-mudan%C3%A7a">Plano GCS ‐ Itens de configuração e controle de configuração e mudança</a></li>
+    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Especifica%C3%A7%C3%A3o-de-Requisitos-de-Dom%C3%ADnio-LPS-%E2%80%90-Objetivo-e-Descri%C3%A7%C3%A3o-dos-Requisitos">Especificação de Requisitos de Domínio LPS ‐ Objetivo e Descrição dos Requisitos</a></li>
+    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Especifica%C3%A7%C3%A3o-de-Requisitos-de-Dom%C3%ADnio-LPS-%E2%80%90-An%C3%A1lise-dos-Requisitos">Especificação de Requisitos de Domínio LPS ‐ Análise dos Requisitos</a></li>
   </ul>
 </details>
 <details>
@@ -108,8 +108,31 @@
 <details>
   <summary><strong>Fase de Análise</strong></summary>
   <ul>
-    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-GCS-%E2%80%90-Escopo">Plano GCS - Escopo</a></li>
-    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Plano-GCS-%E2%80%90-Itens-de-configura%C3%A7%C3%A3o-e-controle-de-configura%C3%A7%C3%A3o-e-mudan%C3%A7a">Plano GCS ‐ Itens de configuração e controle de configuração e mudança</a></li>
+    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-An%C3%A1lise-%E2%80%90-Objetivo-e-Opera%C3%A7%C3%B5es-Candidatas">ESOS ‐ Análise ‐ Objetivo e Operações Candidatas</a></li>
+    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-An%C3%A1lise-%E2%80%90-Opera%C3%A7%C3%B5es-Candidatas-do-Projeto-e-Servi%C3%A7os-Candidatos">ESOS ‐ Análise ‐ Operações Candidatas do Projeto e Serviços Candidatos</a></li>
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-An%C3%A1lise-%E2%80%90-Camada-de-Servi%C3%A7o-e-An%C3%A1lise-de-Gaps">ESOS ‐ Análise ‐ Camada de Serviço e Análise de Gaps</a></li>
+  </ul>
+</details>
+</li>
+    <li>
+<details>
+  <summary><strong>Fase de Design</strong></summary>
+  <ul>
+    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Design-%E2%80%90-Objetivo-e-Esquema-de-Mensagems-dos-Servi%C3%A7os">ESOS ‐ Design ‐ Objetivo e Esquema de Mensagems dos Serviços</a></li>
+    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Design-%E2%80%90-Interfaces-dos-Servi%C3%A7os">ESOS ‐ Design ‐ Interfaces dos Serviços</a></li>
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Design-%E2%80%90-SLA's-das-Opera%C3%A7%C3%B5es-dos-Servi%C3%A7os">ESOS ‐ Design ‐ SLA's das Operações dos Serviços</a></li>
+
+<details>
+  <summary><strong>ESOS ‐ Design ‐ Diagrama de Realização de Serviços</strong></summary>
+  <ul>
+    <li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Design-%E2%80%90-Diagrama-de-Realiza%C3%A7%C3%A3o-de-Servi%C3%A7os-%E2%80%90-CEP-e-Cota%C3%A7%C3%A3o">Diagrama de Realização de Serviços ‐ CEP e Cotação</a></li>
+
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Design-%E2%80%90-Diagrama-de-Realiza%C3%A7%C3%A3o-de-Servi%C3%A7os-%E2%80%90-Pagamentos,-Mensageria-e-Relat%C3%B3rios">Diagrama de Realização de Serviços ‐ Pagamentos, Mensageria e Relatórios</a></li>
+
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/ESOS-%E2%80%90-Design-%E2%80%90-Diagrama-de-Realiza%C3%A7%C3%A3o-de-Servi%C3%A7os-%E2%80%90-Avalia%C3%A7%C3%A3o,-Autentica%C3%A7%C3%A3o-e-Chamados">Diagrama de Realização de Serviços ‐ Avaliação, Autenticação e Chamados</a></li>
+  </ul>
+</details>
+
   </ul>
 </details>
 </li>
@@ -118,4 +141,11 @@
 
 ---
 ## Fase de Teste
-* placeholder
+<details>
+  <summary><strong>Estratégias de Teste e Métricas de Gerenciamento de Serviços</strong></summary>
+  <ul>
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Estrat%C3%A9gias-de-Teste-e-M%C3%A9tricas-de-Gerenciamento-de-Servi%C3%A7os-%E2%80%90-Estrat%C3%A9gia-de-Teste">Estratégias de Teste e Métricas de Gerenciamento de Serviços ‐ Estratégia de Teste</a></li>
+<li><a href="https://github.com/ThauanViana/FreteCheck/wiki/Estrat%C3%A9gias-de-Teste-e-M%C3%A9tricas-de-Gerenciamento-de-Servi%C3%A7os-%E2%80%90-Manuten%C3%A7%C3%A3o-de-Servi%C3%A7os">Estratégias de Teste e Métricas de Gerenciamento de Serviços ‐ Manutenção de Serviços</a></li>
+    
+  </ul>
+</details>
